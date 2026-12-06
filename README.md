@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/shubh0710/dsa-python/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shubh0710/dsa-python/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/shubh0710/dsa-python/tree/master/0219-contains-duplicate-ii) |
+| [0238-product-of-array-except-self](https://github.com/shubh0710/dsa-practice/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/shubh0710/dsa-python/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shubh0710/dsa-python/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shubh0710/dsa-python/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/shubh0710/dsa-practice/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/shubh0710/dsa-python/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
